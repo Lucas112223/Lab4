@@ -17,9 +17,6 @@ public class StreamPlayer extends MediaPlayer {
 
     @Override
     public String whatsPlaying() {
-        if (podcast == null) {
-            return "O homem que mordeu o cao.";
-        }
         return "Stream Player: " + podcast.getTitle();
     }
 }
